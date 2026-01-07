@@ -43,7 +43,7 @@ Este proyecto está pensado como una base escalable para sistemas empresariales 
 ### 1️⃣ Clonar el repositorio
 
 ```bash
-git clone https://github.com/TU_USUARIO/ticket-system.git
+git clone https://github.com/MC3Rony/ticket-system
 cd ticket-system
 ```
 ### 2️⃣ Instalar Dependencias Backend
@@ -67,51 +67,53 @@ php artisan serve
 npm run dev
 http://127.0.0.1:8000
 ```
+## 📂 Estructura del proyecto
+- app/                → Lógica del backend
+- resources/js/       → Frontend (Vue + - - - Inertia)
+- routes/             → Rutas del sistema
+- database/           → Migraciones y seeders
+- public/             → Archivos públicos
 
-app/                → Lógica del backend
-resources/js/       → Frontend (Vue + Inertia)
-routes/             → Rutas del sistema
-database/           → Migraciones y seeders
-public/             → Archivos públicos
+## 🔐 Variables de entorno importantes
+- DB_DATABASE=
+- DB_USERNAME=
+- DB_PASSWORD=
 
-DB_DATABASE=
-DB_USERNAME=
-DB_PASSWORD=
-
+## 📈 Estado del proyecto
 🟡 En desarrollo
 
-Próximas funcionalidades
+## Próximas funcionalidades
 
-CRUD de tickets
+- CRUD de tickets
 
-Estados y prioridades de tickets
+- Estados y prioridades de tickets
 
-Roles de usuario (admin / soporte / usuario)
+- Roles de usuario (admin / soporte / usuario)
 
-Dashboard con métricas
+- Dashboard con métricas
 
-API REST para integración externa
+- API REST para integración externa
 
-🧠 Objetivo del proyecto
+## 🧠 Objetivo del proyecto
 
 Este proyecto forma parte de un portafolio profesional enfocado en:
 
-Buenas prácticas en Laravel
+- Buenas prácticas en Laravel
 
-Arquitectura limpia
+- Arquitectura limpia
 
-Separación de responsabilidades
+- Separación de responsabilidades
 
-Escalabilidad real
+- Escalabilidad real
 
-👤 Autor
+## 👤 Autor
 
 Rony Isai Duarte Marroquín
 Técnico en Sistemas | Desarrollador Laravel
 
-GitHub: https://github.com/TU_USUARIO
+GitHub: https://github.com/MC3Rony
 
-📄 Licencia
+## 📄 Licencia
 
-Este proyecto se distribuye bajo la licencia MIT.
+- Este proyecto se distribuye bajo la licencia MIT.
 ---

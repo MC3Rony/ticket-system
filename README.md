@@ -45,15 +45,28 @@ Este proyecto está pensado como una base escalable para sistemas empresariales 
 ```bash
 git clone https://github.com/TU_USUARIO/ticket-system.git
 cd ticket-system
-
+```
+### 2️⃣ Instalar Dependencias Backend
 composer install
+### 3️⃣ Instalar dependencias del frontend
+```bash
 npm install
+```
+### 4️⃣ Configurar variables de entorno
+```bash
 cp .env.example .env
 php artisan key:generate
+```
+### 5️⃣ Ejecutar migraciones
+```bash
 php artisan migrate
+```
+### 6️⃣ Ejecutar el proyecto en local
+```bash
 php artisan serve
 npm run dev
 http://127.0.0.1:8000
+```
 
 app/                → Lógica del backend
 resources/js/       → Frontend (Vue + Inertia)
